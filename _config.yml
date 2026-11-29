@@ -20,4 +20,4 @@ repo_name: "TBD"
 repo: ucsb-cs156-f26/proj-dining-caching-proxy-f26-06
 owner: ucsb-cs156-f26
 repo_name: proj-dining-caching-proxy-f26-06
-pull_requests: []
+pull_requests: [{"author":{"id":"U_kgDOC5a6aA","is_bot":false,"login":"DeseraeM","name":""},"headRefName":"dm-fix-maven-config","number":26,"title":"Remove comments from maven.config","url":"https://github.com/ucsb-cs156-f26/proj-dining-caching-proxy-f26-06/pull/26"}]
